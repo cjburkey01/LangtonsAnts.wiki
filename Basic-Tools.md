@@ -4,3 +4,7 @@ The first tool in the list is the Set Speed button.  When you click it, you will
 
 After the Set Speed tool, we see the cycle button.  This will run one cycle of the simulation.  Pretty simple, the button is T.  It's not C because it used to be called Tick and I set up a Clear button, but that's for later.
 
+After that are the play and pause tools.  They will pause and play the simulation at the speed you set earlier, or 20 if you didn't change it.
+
+Now we get a little more in depth, not really though.  The clear button(which is red because it's deadly) will remove all objects in the draw window, including ants!
+
