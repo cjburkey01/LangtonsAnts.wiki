@@ -4,4 +4,4 @@ Anyway, when you launch Langton's Ant, it will display a small window asking for
 
 After you enter a size, 2 windows will appear.  The main large one is the window where you see a grid.  Inside the window, you see a toolbar at the top with some stats.  Most of them are self-explanatory.  Next we have the main draw area.  This is where you see the grid.  Here is where you will spend most of your time.  On the left, you can see a tool bar, this contains all the tools one could possibly want for a simple Langton's Ant simulation.
 
-Next, you should check out [BasicTools](https://github.com/cjburkey01/LangtonsAnts/wiki/BasicTools)
+Next, you should check out [BasicTools](https://github.com/cjburkey01/LangtonsAnts/wiki/Basic-Tools)
