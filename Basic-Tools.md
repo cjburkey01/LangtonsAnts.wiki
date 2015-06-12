@@ -21,3 +21,5 @@ Place random ant and center ant are both simple.  The random ant will place an a
 Finally we have change TileSize.  Remember the starting small window?  Well, that's the box that opens when you click this button, and you can change it here too(only in the latest update[0.3] though).
 
 Next we'll get to place and removing stuff.  Woo!
+
+Finally, we get to [Editing](https://github.com/cjburkey01/LangtonsAnts/wiki/Editing)
