@@ -13,3 +13,11 @@ We now have the save and load buttons, the save button will save a copy of your 
 The open folder button will open the folder that contains all the maps.  Here you can paste maps you download or copy some of your own.  You can even edit the maps, they are written in plain text so you can open the file in textedit or something.
 
 Next, are some settings buttons, AllowDragging, CursorCircle, and Grid.  The allow dragging will permit dragging so you can click and hold to set the color.  One "problem" is you cannot tap to place in drag mode.  The cursor circle is the circle around your cursor in the main window, if you move your mouse around in there you'll be able to see it.  The grid is pretty easy to understand, I shouldn't have to explain it.
+
+Now we get to placement stuff.  The placement mode button will change how you place things.  By default it is set to NORMAL which means when you click in the main window, you will place a black square.  If it says ANT, you will place ants instead.
+
+Place random ant and center ant are both simple.  The random ant will place an ant in a random place.  The center ant will put an ant in the center of the screen.
+
+Finally we have change TileSize.  Remember the starting small window?  Well, that's the box that opens when you click this button, and you can change it here too(only in the latest update[0.3] though).
+
+Next we'll get to place and removing stuff.  Woo!
