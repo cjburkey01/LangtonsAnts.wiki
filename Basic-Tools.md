@@ -12,3 +12,4 @@ We now have the save and load buttons, the save button will save a copy of your 
 
 The open folder button will open the folder that contains all the maps.  Here you can paste maps you download or copy some of your own.  You can even edit the maps, they are written in plain text so you can open the file in textedit or something.
 
+Next, are some settings buttons, AllowDragging, CursorCircle, and Grid.  The allow dragging will permit dragging so you can click and hold to set the color.  One "problem" is you cannot tap to place in drag mode.  The cursor circle is the circle around your cursor in the main window, if you move your mouse around in there you'll be able to see it.  The grid is pretty easy to understand, I shouldn't have to explain it.
