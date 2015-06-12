@@ -8,3 +8,5 @@ After that are the play and pause tools.  They will pause and play the simulatio
 
 Now we get a little more in depth, not really though.  The clear button(which is red because it's deadly) will remove all objects in the draw window, including ants!
 
+We now have the save and load buttons, the save button will save a copy of your map with the file name you specify in the window that pops up.  The load button will show a dropdown menu where you can pick the map you want to load.
+
